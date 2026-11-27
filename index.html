@@ -4,6 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Irfan Ramiza - Portfolio</title>
+    <!-- Google Analytics 4 (Consent Mode v2 — denied until visitor accepts) -->
+    <script>
+        window.GA_MEASUREMENT_ID = 'G-PBNJNMPFFW';
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            wait_for_update: 500
+        });
+        gtag('js', new Date());
+        gtag('config', window.GA_MEASUREMENT_ID, {
+            anonymize_ip: true,
+            send_page_view: true
+        });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PBNJNMPFFW"></script>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1416,6 +1435,7 @@
                 <a href="https://www.linkedin.com/in/mibmr/" target="_blank" class="social-link">LinkedIn</a>
                 <a href="https://github.com/IR02" target="_blank" class="social-link">GitHub</a>
                 <a href="mailto:irfanramiza01@gmail.com" class="social-link">Email</a>
+                <button type="button" class="social-link cookie-settings-btn" id="cookieSettingsBtn">Cookie settings</button>
             </div>
         </div>
     </footer>
@@ -1426,6 +1446,19 @@
             <img alt="">
             <figcaption></figcaption>
         </figure>
+    </div>
+
+    <!-- Cookie / analytics consent (UK & EU) -->
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+        <div class="cookie-banner-inner">
+            <p class="cookie-banner-text">
+                This site uses Google Analytics to understand visits and clicks. Analytics cookies are used only if you accept.
+            </p>
+            <div class="cookie-banner-actions">
+                <button type="button" class="btn btn-primary cookie-accept" id="cookieAccept">Accept</button>
+                <button type="button" class="btn btn-secondary cookie-reject" id="cookieReject">Reject</button>
+            </div>
+        </div>
     </div>
 
     <!-- EmailJS SDK -->

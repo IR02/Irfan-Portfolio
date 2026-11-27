@@ -1,3 +1,206 @@
+// ========== Google Analytics 4 helpers ==========
+const ANALYTICS_CONSENT_KEY = 'analytics_consent';
+
+function trackEvent(name, params) {
+    if (typeof gtag !== 'function') return;
+    gtag('event', name, params || {});
+}
+
+function updateAnalyticsConsent(granted) {
+    if (typeof gtag !== 'function') return;
+    const value = granted ? 'granted' : 'denied';
+    gtag('consent', 'update', {
+        analytics_storage: value,
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+    });
+}
+
+function getStoredAnalyticsConsent() {
+    try {
+        return localStorage.getItem(ANALYTICS_CONSENT_KEY);
+    } catch (e) {
+        return null;
+    }
+}
+
+function setStoredAnalyticsConsent(value) {
+    try {
+        localStorage.setItem(ANALYTICS_CONSENT_KEY, value);
+    } catch (e) {
+        // Ignore storage errors (private mode, etc.)
+    }
+}
+
+function showCookieBanner() {
+    const banner = document.getElementById('cookieBanner');
+    if (banner) banner.hidden = false;
+}
+
+function hideCookieBanner() {
+    const banner = document.getElementById('cookieBanner');
+    if (banner) banner.hidden = true;
+}
+
+function applyStoredConsent() {
+    const stored = getStoredAnalyticsConsent();
+    if (stored === 'granted') {
+        updateAnalyticsConsent(true);
+        hideCookieBanner();
+        return true;
+    }
+    if (stored === 'denied') {
+        updateAnalyticsConsent(false);
+        hideCookieBanner();
+        return true;
+    }
+    showCookieBanner();
+    return false;
+}
+
+function initCookieConsent() {
+    const acceptBtn = document.getElementById('cookieAccept');
+    const rejectBtn = document.getElementById('cookieReject');
+    const settingsBtn = document.getElementById('cookieSettingsBtn');
+
+    if (acceptBtn) {
+        acceptBtn.addEventListener('click', () => {
+            setStoredAnalyticsConsent('granted');
+            updateAnalyticsConsent(true);
+            hideCookieBanner();
+        });
+    }
+
+    if (rejectBtn) {
+        rejectBtn.addEventListener('click', () => {
+            setStoredAnalyticsConsent('denied');
+            updateAnalyticsConsent(false);
+            hideCookieBanner();
+        });
+    }
+
+    if (settingsBtn) {
+        settingsBtn.addEventListener('click', () => {
+            showCookieBanner();
+        });
+    }
+
+    applyStoredConsent();
+}
+
+function getClickLocation(el) {
+    if (el.closest('.hero')) return 'hero';
+    if (el.closest('.footer')) return 'footer';
+    if (el.closest('#contact')) return 'contact';
+    if (el.closest('.navbar')) return 'nav';
+    return 'other';
+}
+
+function initAnalyticsClickTracking() {
+    document.addEventListener('click', (e) => {
+        const target = e.target.closest('a, button');
+        if (!target) return;
+
+        // CV / Resume
+        if (target.matches('a[href="Resume.pdf"]') || target.getAttribute('href') === 'Resume.pdf') {
+            trackEvent('cv_download', { location: getClickLocation(target) });
+            return;
+        }
+
+        // Project outbound links (GitHub / website on cards)
+        if (target.classList.contains('project-link-secondary')) {
+            const card = target.closest('.project-card');
+            const titleEl = card ? card.querySelector('.project-title') : null;
+            trackEvent('project_click', {
+                project_title: titleEl ? titleEl.textContent.trim() : 'unknown',
+                link_url: target.href || '',
+                link_type: (target.textContent || '').trim().toLowerCase() || 'link'
+            });
+            return;
+        }
+
+        // Project "More" interest
+        if (target.classList.contains('project-more-btn')) {
+            const card = target.closest('.project-card');
+            const titleEl = card ? card.querySelector('.project-title') : null;
+            trackEvent('project_interest', {
+                project_title: titleEl ? titleEl.textContent.trim() : 'unknown'
+            });
+            return;
+        }
+
+        // Mailto / email
+        const href = target.getAttribute('href') || '';
+        if (href.startsWith('mailto:')) {
+            trackEvent('contact_click', { location: getClickLocation(target) });
+            return;
+        }
+
+        // Nav section clicks only (.nav-link)
+        if (target.classList.contains('nav-link')) {
+            trackEvent('nav_click', { section: href.replace('#', '') || 'unknown' });
+            return;
+        }
+
+        // LinkedIn / GitHub profile only (not cert links, not project repos)
+        if (target.tagName === 'A' && !target.classList.contains('cert-link') && !target.classList.contains('project-link-secondary')) {
+            try {
+                const url = new URL(href, window.location.origin);
+                if (url.hostname.includes('linkedin.com') && /\/in\/mibmr\/?$/.test(url.pathname)) {
+                    trackEvent('outbound_click', {
+                        network: 'linkedin',
+                        location: getClickLocation(target)
+                    });
+                    return;
+                }
+                if (url.hostname === 'github.com' && /^\/IR02\/?$/.test(url.pathname)) {
+                    trackEvent('outbound_click', {
+                        network: 'github',
+                        location: getClickLocation(target)
+                    });
+                    return;
+                }
+            } catch (err) { /* ignore invalid hrefs */ }
+        }
+    }, true);
+}
+
+function initScrollDepthTracking() {
+    const milestones = [25, 50, 75, 100];
+    const fired = new Set();
+    let ticking = false;
+
+    function checkDepth() {
+        ticking = false;
+        const doc = document.documentElement;
+        const scrollTop = window.pageYOffset || doc.scrollTop;
+        const height = doc.scrollHeight - doc.clientHeight;
+        if (height <= 0) return;
+        const percent = Math.min(100, Math.round((scrollTop / height) * 100));
+
+        milestones.forEach((m) => {
+            if (percent >= m && !fired.has(m)) {
+                fired.add(m);
+                trackEvent('scroll_depth', { percent: m });
+            }
+        });
+    }
+
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            ticking = true;
+            requestAnimationFrame(checkDepth);
+        }
+    }, { passive: true });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    initCookieConsent();
+    initAnalyticsClickTracking();
+    initScrollDepthTracking();
+});
+
 // Navigation scroll effect
 const navbar = document.querySelector('.navbar');
 let lastScroll = 0;
@@ -1233,6 +1436,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 );
                 
                 console.log('EmailJS success:', result);
+
+                trackEvent('contact_form_submit', { status: 'success' });
                
                 // Success message
                 if (submitButton) {
