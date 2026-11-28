@@ -1617,7 +1617,10 @@ section {
 
 .social-links {
     display: flex;
-    gap: 2rem;
+    flex-wrap: wrap;
+    gap: 1.25rem 2rem;
+    justify-content: center;
+    align-items: center;
 }
 
 .social-link {
@@ -1652,7 +1655,8 @@ button.cookie-settings-btn {
     padding: 0;
     font: inherit;
     cursor: pointer;
-    color: var(--text-primary);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
 }
 
 /* Cookie consent banner */
@@ -1700,6 +1704,21 @@ button.cookie-settings-btn {
 .cookie-banner-actions .btn {
     padding: 0.55rem 1.25rem;
     font-size: 0.9rem;
+    width: auto;
+}
+
+@media (max-width: 768px) {
+    .footer .container {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .social-links {
+        gap: 0.85rem 1.25rem;
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 640px) {
@@ -1708,12 +1727,20 @@ button.cookie-settings-btn {
         align-items: stretch;
     }
 
+    .cookie-banner-text {
+        text-align: center;
+        flex-basis: auto;
+    }
+
     .cookie-banner-actions {
         width: 100%;
+        justify-content: center;
     }
 
     .cookie-banner-actions .btn {
-        flex: 1;
+        flex: 1 1 0;
+        width: auto;
+        max-width: none;
         text-align: center;
     }
 }
@@ -1800,6 +1827,11 @@ button.cookie-settings-btn {
     .btn {
         width: 100%;
         text-align: center;
+    }
+
+    /* Keep cookie banner actions side-by-side, not full-bleed */
+    .cookie-banner-actions .btn {
+        width: auto;
     }
 }
 
