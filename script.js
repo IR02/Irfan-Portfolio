@@ -492,38 +492,30 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
     
-    // Awards More/Less: 6 on desktop/laptop, 3 on mobile/tablet
+    // Awards More/Less: CSS hides overflow (6 desktop / 3 mobile); JS toggles .awards-expanded
     const showMoreAwardsBtn = document.getElementById('showMoreAwards');
     const showLessAwardsBtn = document.getElementById('showLessAwards');
     const awardsGrid = document.getElementById('awardsGrid');
     const awardCards = awardsGrid
         ? Array.from(awardsGrid.querySelectorAll('.award-card'))
         : [];
-    let awardsExpanded = false;
 
     const getAwardsPreviewCount = () =>
         window.matchMedia('(max-width: 768px)').matches ? 3 : 6;
 
-    const updateAwardsVisibility = () => {
-        if (!awardCards.length) return;
+    const updateAwardsToggle = () => {
+        if (!awardsGrid || !awardCards.length) return;
 
         const previewCount = getAwardsPreviewCount();
         const needsToggle = awardCards.length > previewCount;
-        const visibleCount = awardsExpanded || !needsToggle
-            ? awardCards.length
-            : previewCount;
-
-        awardCards.forEach((card, index) => {
-            const shouldShow = index < visibleCount;
-            card.classList.toggle('award-hidden', !shouldShow);
-            card.classList.remove('award-compact-hidden', 'award-revealed');
-        });
+        const expanded = awardsGrid.classList.contains('awards-expanded');
 
         if (showMoreAwardsBtn && showLessAwardsBtn) {
             if (!needsToggle) {
+                awardsGrid.classList.add('awards-expanded');
                 showMoreAwardsBtn.style.display = 'none';
                 showLessAwardsBtn.style.display = 'none';
-            } else if (awardsExpanded) {
+            } else if (expanded) {
                 showMoreAwardsBtn.style.display = 'none';
                 showLessAwardsBtn.style.display = 'inline-block';
             } else {
@@ -533,39 +525,27 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    if (showMoreAwardsBtn && showLessAwardsBtn && awardCards.length) {
+    if (showMoreAwardsBtn && showLessAwardsBtn && awardsGrid && awardCards.length) {
+        awardsGrid.classList.remove('awards-expanded');
+
         showMoreAwardsBtn.addEventListener('click', () => {
-            awardsExpanded = true;
-            updateAwardsVisibility();
-            awardCards.forEach((card, index) => {
-                if (index >= getAwardsPreviewCount()) {
-                    card.classList.add('fade-in-up');
-                }
-            });
+            awardsGrid.classList.add('awards-expanded');
+            updateAwardsToggle();
             setTimeout(() => {
                 showLessAwardsBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             }, 300);
         });
 
         showLessAwardsBtn.addEventListener('click', () => {
-            awardsExpanded = false;
-            awardCards.forEach(card => card.classList.remove('fade-in-up'));
-            updateAwardsVisibility();
+            awardsGrid.classList.remove('awards-expanded');
+            updateAwardsToggle();
             setTimeout(() => {
                 document.getElementById('awards').scrollIntoView({ behavior: 'smooth', block: 'start' });
             }, 300);
         });
 
-        window.addEventListener('resize', () => {
-            if (!awardsExpanded) {
-                updateAwardsVisibility();
-            } else {
-                // Keep expanded, but refresh button state if breakpoint no longer needs toggle
-                updateAwardsVisibility();
-            }
-        });
-
-        updateAwardsVisibility();
+        window.addEventListener('resize', updateAwardsToggle);
+        updateAwardsToggle();
     } else if (showMoreAwardsBtn) {
         showMoreAwardsBtn.style.display = 'none';
         if (showLessAwardsBtn) {

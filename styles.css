@@ -2017,6 +2017,11 @@ button.cookie-settings-btn {
     display: none !important;
 }
 
+/* Desktop/laptop: show 6 awards until expanded */
+.awards-grid:not(.awards-expanded) .award-card:nth-child(n + 7) {
+    display: none !important;
+}
+
 .awards-more {
     text-align: center;
     margin-top: 2rem;
@@ -2343,6 +2348,11 @@ button.cookie-settings-btn {
 @media (max-width: 768px) {
     .awards-grid {
         grid-template-columns: 1fr;
+    }
+
+    /* Mobile: show 3 awards until expanded */
+    .awards-grid:not(.awards-expanded) .award-card:nth-child(n + 4) {
+        display: none !important;
     }
 }
 
