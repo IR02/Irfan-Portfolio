@@ -492,43 +492,81 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
     
-    // Awards More/Less functionality
+    // Awards More/Less: 6 on desktop/laptop, 3 on mobile/tablet
     const showMoreAwardsBtn = document.getElementById('showMoreAwards');
     const showLessAwardsBtn = document.getElementById('showLessAwards');
-    const hiddenAwards = document.querySelectorAll('.award-hidden');
-    const compactAwards = document.querySelectorAll('.award-compact-hidden');
-    
-    if (showMoreAwardsBtn && showLessAwardsBtn && (hiddenAwards.length > 0 || compactAwards.length > 0)) {
+    const awardsGrid = document.getElementById('awardsGrid');
+    const awardCards = awardsGrid
+        ? Array.from(awardsGrid.querySelectorAll('.award-card'))
+        : [];
+    let awardsExpanded = false;
+
+    const getAwardsPreviewCount = () =>
+        window.matchMedia('(max-width: 768px)').matches ? 3 : 6;
+
+    const updateAwardsVisibility = () => {
+        if (!awardCards.length) return;
+
+        const previewCount = getAwardsPreviewCount();
+        const needsToggle = awardCards.length > previewCount;
+        const visibleCount = awardsExpanded || !needsToggle
+            ? awardCards.length
+            : previewCount;
+
+        awardCards.forEach((card, index) => {
+            const shouldShow = index < visibleCount;
+            card.classList.toggle('award-hidden', !shouldShow);
+            card.classList.remove('award-compact-hidden', 'award-revealed');
+        });
+
+        if (showMoreAwardsBtn && showLessAwardsBtn) {
+            if (!needsToggle) {
+                showMoreAwardsBtn.style.display = 'none';
+                showLessAwardsBtn.style.display = 'none';
+            } else if (awardsExpanded) {
+                showMoreAwardsBtn.style.display = 'none';
+                showLessAwardsBtn.style.display = 'inline-block';
+            } else {
+                showMoreAwardsBtn.style.display = 'inline-block';
+                showLessAwardsBtn.style.display = 'none';
+            }
+        }
+    };
+
+    if (showMoreAwardsBtn && showLessAwardsBtn && awardCards.length) {
         showMoreAwardsBtn.addEventListener('click', () => {
-            hiddenAwards.forEach(award => {
-                award.classList.remove('award-hidden');
-                award.classList.add('fade-in-up');
+            awardsExpanded = true;
+            updateAwardsVisibility();
+            awardCards.forEach((card, index) => {
+                if (index >= getAwardsPreviewCount()) {
+                    card.classList.add('fade-in-up');
+                }
             });
-            compactAwards.forEach(award => {
-                award.classList.add('award-revealed');
-            });
-            showMoreAwardsBtn.style.display = 'none';
-            showLessAwardsBtn.style.display = 'inline-block';
             setTimeout(() => {
                 showLessAwardsBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             }, 300);
         });
-        
+
         showLessAwardsBtn.addEventListener('click', () => {
-            hiddenAwards.forEach(award => {
-                award.classList.add('award-hidden');
-                award.classList.remove('fade-in-up');
-            });
-            compactAwards.forEach(award => {
-                award.classList.remove('award-revealed');
-            });
-            showMoreAwardsBtn.style.display = 'inline-block';
-            showLessAwardsBtn.style.display = 'none';
+            awardsExpanded = false;
+            awardCards.forEach(card => card.classList.remove('fade-in-up'));
+            updateAwardsVisibility();
             setTimeout(() => {
                 document.getElementById('awards').scrollIntoView({ behavior: 'smooth', block: 'start' });
             }, 300);
         });
-    } else if (showMoreAwardsBtn && hiddenAwards.length === 0) {
+
+        window.addEventListener('resize', () => {
+            if (!awardsExpanded) {
+                updateAwardsVisibility();
+            } else {
+                // Keep expanded, but refresh button state if breakpoint no longer needs toggle
+                updateAwardsVisibility();
+            }
+        });
+
+        updateAwardsVisibility();
+    } else if (showMoreAwardsBtn) {
         showMoreAwardsBtn.style.display = 'none';
         if (showLessAwardsBtn) {
             showLessAwardsBtn.style.display = 'none';
