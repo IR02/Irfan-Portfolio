@@ -546,7 +546,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const lessBtn = projectCard.querySelector('.project-less-btn');
             
             extraContent.forEach(p => {
-                p.style.display = 'block';
+                p.style.display = p.classList.contains('project-highlights') ? 'grid' : 'block';
             });
             btn.style.display = 'none';
             if (lessBtn) {
@@ -892,7 +892,8 @@ const skillsDatabase = {
     ],
     programming: [
         'Python', 'C++', 'Fortran', 'Julia', 'Rust', 'MATLAB', 'Simulink', 
-        'Mathematica', 'GoLang', 'Verilog', 'VHDL', 'HTML', 'CSS', 'JS'
+        'Mathematica', 'GoLang', 'Verilog', 'VHDL', 'HTML', 'CSS', 'JS',
+        'PyVISA', 'GPIB'
     ],
     mechanicalElectrical: [
         'Fusion 360', 'SolidWorks', 'Siemens NX', 'CATIA', 'Creo Parametric', 
@@ -912,6 +913,11 @@ const skillsDatabase = {
         'Optical Coupling', 'Optical Testing', 'Interferometry', 'Optical Metrology',
         'Fourier Optics', 'Optical Polarisation', 'Diffraction', 'Image Processing',
         'Microscopy', 'Holography',
+        'Optical Characterisation', 'Optical Spectrum Analyser', 'Fibre Optics',
+        'Photonic Components', 'Instrumentation', 'Oscilloscope', 'Frequency Response',
+        'Signal Integrity', 'Digital Signal Processing', 'Eye Diagram Analysis',
+        'BER Modelling', 'Numerical Modelling', 'Ray Tracing', 'Computer Vision',
+        'Uncertainty Analysis', 'Experimental Validation', 'Data Analysis',
         'Silicon Photonics', 'PIC Design', 'Photonic Packaging', 'Optical Modulators',
         'Heterogeneous Integration'
     ],
@@ -919,8 +925,8 @@ const skillsDatabase = {
         'Qiskit', 'Pennylane', 'Cirq', 'TKET', 'Qiskit Pulse', 'VQE', 'QAOA', 
         'Quantum Error Mitigation', 'TensorFlow Quantum', 'TF Quantum', 
         'QuTiP', 'ProjectQ', 'Yao.jl',
-        'PyTorch', 'JAX', 'Flax', 'NumPy', 'SciPy', 'Pandas', 'Matplotlib', 'Scikit-Learn', 
-        'Scikit-learn', 'CUDA', 'MPI', 'OpenMP', 'Git', 'GitHub', 'Docker', 
+        'PyTorch', 'JAX', 'Flax', 'NumPy', 'SciPy', 'Pandas', 'Matplotlib', 'Scikit-Learn',
+        'Scikit-learn', 'CUDA', 'MPI', 'OpenMP', 'Git', 'GitHub', 'Docker',
         'Apptainer', 'SLURM', 'Linux', 'Bash', 'Conda', 'Mamba', 'JupyterLab', 'LaTeX'
     ],
     interest: [
