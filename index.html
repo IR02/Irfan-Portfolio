@@ -394,12 +394,119 @@
             </div>
             <p class="project-filter-desc" id="projectFilterDesc">Showing 4 of 27 projects</p>
             <div class="projects-grid">
-                <div class="project-card" data-category="research">
+<div class="project-card" data-category="laboratory">
+                                                        <div class="project-image">
+                                                            <img src="optics/spectral-fbg-reflection.jpg" alt="Fibre Bragg grating reflection spectra comparing optical spectrum analyser and tunable-laser measurements around 1550 nm" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                                                        </div>
+                                                        <div class="project-content">
+                                                            <h3 class="project-title">Photonic Component Characterisation &amp; Optical Spectral Metrology</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
+                                                            <div class="project-description">
+                                                                <p>Characterised semiconductor optical sources and passive fibre-optic components using an optical spectrum analyser, tunable laser and optical power meter. Investigated instrument response, spectral bandwidth, optical insertion loss, coupling ratios and wavelength-dependent reflection through Python-based numerical analysis and experimental measurements around 1550 nm.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Classification.</strong> MSc Optics &amp; Photonics — Laboratory Experiments.</p>
+                                                                <div class="project-description-extra project-highlights" style="display: none;">
+                                                                    <div class="project-highlight"><span class="project-highlight-value">37</span><span class="project-highlight-label">Optical spectra reprocessed</span></div>
+                                                                    <div class="project-highlight"><span class="project-highlight-value">41.7 nm</span><span class="project-highlight-label">SLD spectral bandwidth</span></div>
+                                                                    <div class="project-highlight"><span class="project-highlight-value">43:57</span><span class="project-highlight-label">Measured coupler split</span></div>
+                                                                    <div class="project-highlight"><span class="project-highlight-value">0.441 nm</span><span class="project-highlight-label">FBG reflection bandwidth</span></div>
+                                                                </div>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Optical instrumentation and data acquisition.</strong> Conducted optical measurements using an HP 86140A optical spectrum analyser, Santec TSL-210 tunable laser, Thorlabs superluminescent diode, HP 8153A optical power meter, 2 × 2 fibre coupler and fibre Bragg grating. Acquired optical spectra and power measurements across different resolution bandwidths and laser wavelengths from 1515 to 1595 nm. Instrument control used Python with PyVISA over a GPIB connection to the analyser.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Instrument-response modelling.</strong> Developed a convolution model representing the optical spectrum analyser response as a rectangular slit convolved with a Gaussian optical image. The analysis identified an effective slit width of 0.937 times the configured resolution bandwidth and a Gaussian image FWHM of 0.120 ± 0.008 nm. Reprocessed 37 exported optical traces using Python, reproducing the instrument’s integrated-power readings within 0.4 dB for 36 of the 37 traces.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Semiconductor optical source characterisation.</strong> Compared the spectral characteristics of a narrowband tunable laser and broadband superluminescent diode. The SLD exhibited a measured spectral bandwidth of 41.7 ± 0.3 nm. Its spectral peak increased by 9.9 ± 0.1 dB per decade of analyser bandwidth, closely matching the theoretical prediction of 10 dB per decade. Investigated automatic power control, automatic current control, coherence and instrument-limited spectral resolution.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Passive photonic component testing.</strong> Characterised a nominal 50:50 fibre coupler and obtained a measured splitting ratio of approximately 43:57. Measured insertion losses of approximately 4.66 dB and 3.44 dB at the two output ports, with mean excess loss of 0.99 dB, including connector contributions. Measured the wavelength-selective reflection spectrum of a fibre Bragg grating using both broadband-source spectroscopy and tunable-laser wavelength scanning. The OSA-measured reflection bandwidth was 0.441 ± 0.008 nm. Compared both measurement methods using numerical convolution and wavelength-scale alignment.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Calibration, troubleshooting and data integrity.</strong> Identified a wavelength-scale discrepancy of approximately 1.4–1.5 nm between the laser and optical spectrum analyser. Investigated a substantial absolute-power discrepancy between the OSA and laser display, together with connector repeatability, wavelength sampling, measurement inconsistencies and optical interference. Used uncertainty analysis, regression, independent measurement comparisons and sensitivity tests to distinguish supported component characteristics from unresolved instrument errors. Absolute grating reflectivity could not be reliably established because of the unresolved calibration and reference-measurement limitations.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Engineering relevance.</strong> The project demonstrates hands-on experience directly relevant to photonic component testing, optical instrumentation, passive optical devices, fibre-optic assemblies, wavelength-division multiplexing and photonic packaging test workflows.</p>
+                                                                <div class="project-description-extra" style="display: none;">
+                                                                    <p><strong>Figures.</strong> Experimental bench layout and measured spectral results.</p>
+                                                                    <div class="project-gallery">
+                                                                        <figure class="project-figure">
+                                                                            <img src="optics/spectral-lab-setup.jpg" alt="Optical bench with optical spectrum analyser, tunable laser, SLD, fibre coupler and power meter for spectral characterisation">
+                                                                            <figcaption>Experimental optical bench and measurement configurations for source, coupler and grating characterisation.</figcaption>
+                                                                        </figure>
+                                                                        <figure class="project-figure">
+                                                                            <img src="optics/spectral-osa-response.jpg" alt="Optical spectrum analyser instrument-response modelling with slit and Gaussian convolution fit">
+                                                                            <figcaption>Instrument-response modelling of the optical spectrum analyser slit and image width.</figcaption>
+                                                                        </figure>
+                                                                        <figure class="project-figure">
+                                                                            <img src="optics/spectral-laser-sld.jpg" alt="Spectral comparison of tunable laser and superluminescent diode sources">
+                                                                            <figcaption>Laser and SLD spectral comparison across analyser resolution bandwidths.</figcaption>
+                                                                        </figure>
+                                                                        <figure class="project-figure">
+                                                                            <img src="optics/spectral-fibre-coupler.jpg" alt="Fibre coupler transmission, split ratio and insertion-loss measurements versus wavelength">
+                                                                            <figcaption>Fibre coupler characterisation, including measured split ratio and excess loss with connectors.</figcaption>
+                                                                        </figure>
+                                                                    </div>
+                                                                </div>
+                                                                <button class="project-more-btn">More</button>
+                                                                <button class="project-less-btn" style="display: none;">Less</button>
+                                                            </div>
+                                                            <div class="project-tags">
+                                                                <span class="project-tag">Python</span>
+                                                                <span class="project-tag">Optical Characterisation</span>
+                                                                <span class="project-tag">Optical Testing</span>
+                                                                <span class="project-tag">Optical Spectrum Analyser</span>
+                                                                <span class="project-tag">Data Analysis</span>
+                                                                <span class="project-tag">Optical Metrology</span>
+                                                                <span class="project-tag">PyVISA</span>
+                                                                <span class="project-tag">GPIB</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+<div class="project-card" data-category="laboratory">
+                                                        <div class="project-image">
+                                                            <img src="optics/fibre-link-eye-diagrams.jpg" alt="Simulated eye diagrams for 1 Gb/s at 92 km and 10 Gb/s at 17.5 km optical fibre links" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                                                        </div>
+                                                        <div class="project-content">
+                                                            <h3 class="project-title">Optical Fibre Link Modelling &amp; Signal Integrity Analysis</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
+                                                            <div class="project-description">
+                                                                <p>Developed a computational optical communications model to investigate attenuation, chromatic dispersion, receiver noise and intersymbol interference in 1 and 10 Gb/s fibre links. The study combined Gaussian pulse propagation, statistical noise modelling, digital signal processing and eye-diagram analysis to identify the dominant limitations on transmission distance.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Classification.</strong> MSc Optics &amp; Photonics — Laboratory Experiments.</p>
+                                                                <div class="project-description-extra project-highlights" style="display: none;">
+                                                                    <div class="project-highlight"><span class="project-highlight-value">92.03 km</span><span class="project-highlight-label">Simulated reach at 1 Gb/s</span></div>
+                                                                    <div class="project-highlight"><span class="project-highlight-value">17.58 km</span><span class="project-highlight-label">Simulated reach at 10 Gb/s</span></div>
+                                                                    <div class="project-highlight"><span class="project-highlight-value">84.80 km</span><span class="project-highlight-label">10 Gb/s without dispersion</span></div>
+                                                                    <div class="project-highlight"><span class="project-highlight-value">&lt; 1 m</span><span class="project-highlight-label">Numerical convergence difference</span></div>
+                                                                </div>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Computational modelling and signal processing.</strong> Modelled energy-conserving Gaussian optical pulses propagating through fibre at 1550 nm, incorporating optical attenuation, chromatic dispersion and source spectral linewidth. Simulated photon shot noise using Poisson statistics and receiver electronic noise using noise-equivalent power. Implemented a second-order Butterworth receiver filter and calibrated the sampling phase from the noiseless signal response.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Signal integrity and transmission performance.</strong> Used eye diagrams, pattern-conditioned decision statistics and a six-sigma Q-factor criterion to estimate maximum transmission distances. The model predicted transmission limits of 92.03 km at 1 Gb/s and 17.58 km at 10 Gb/s. Controlled removal of individual impairments established that attenuation was the dominant limitation at 1 Gb/s, while dispersion-induced intersymbol interference dominated at 10 Gb/s. Removing chromatic dispersion increased the simulated 10 Gb/s transmission distance from 17.58 km to 84.80 km.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Numerical verification and sensitivity analysis.</strong> Performed parameter sensitivity analysis to investigate the effects of fibre attenuation, dispersion, source linewidth, optical power and receiver noise. Independent filter construction and direct convolution reproduced the calculated eye Q-factor to within 10⁻¹⁰ relative error. Increasing the temporal resolution from 128 to 1024 samples per bit changed the predicted transmission limit by less than 1 metre. Applied direct simulated error counting and a Chernoff-bound analysis to evaluate the limitations of Gaussian-tail BER approximations. The predicted transmission distances are computational results obtained under an idealised receiver and Gaussian pulse model, not experimentally measured transmission performance.</p>
+                                                                <p class="project-description-extra" style="display: none;"><strong>Engineering relevance.</strong> The project demonstrates skills applicable to optical link budgets, high-speed optical interconnects, signal integrity, transceiver development and system-level optical communications modelling.</p>
+                                                                <div class="project-description-extra" style="display: none;">
+                                                                    <p><strong>Figures.</strong> Simulated eye diagrams and sensitivity analysis from the numerical model.</p>
+                                                                    <div class="project-gallery">
+                                                                        <figure class="project-figure">
+                                                                            <img src="optics/fibre-link-eye-diagrams.jpg" alt="Simulated eye openings at 1 Gb/s over 92 km and 10 Gb/s over 17.5 km">
+                                                                            <figcaption>Simulated eye diagrams at the modelled transmission limits for 1 Gb/s and 10 Gb/s links.</figcaption>
+                                                                        </figure>
+                                                                        <figure class="project-figure">
+                                                                            <img src="optics/fibre-link-sensitivity.jpg" alt="Local sensitivity of simulated fibre-link reach to loss, dispersion, linewidth, NEP and peak power">
+                                                                            <figcaption>Parameter sensitivity analysis showing loss-limited behaviour at 1 Gb/s and dispersion-limited behaviour at 10 Gb/s.</figcaption>
+                                                                        </figure>
+                                                                    </div>
+                                                                </div>
+                                                                <button class="project-more-btn">More</button>
+                                                                <button class="project-less-btn" style="display: none;">Less</button>
+                                                            </div>
+                                                            <div class="project-tags">
+                                                                <span class="project-tag">Python</span>
+                                                                <span class="project-tag">SciPy</span>
+                                                                <span class="project-tag">Optical Communications</span>
+                                                                <span class="project-tag">Signal Integrity</span>
+                                                                <span class="project-tag">Digital Signal Processing</span>
+                                                                <span class="project-tag">Numerical Modelling</span>
+                                                                <span class="project-tag">Eye Diagram Analysis</span>
+                                                                <span class="project-tag">BER Modelling</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+<div class="project-card" data-category="research">
                                         <div class="project-image">
                                                             <img src="fyp/fyp-coupons.png" alt="Twenty-two machined woven carbon fibre reinforced polymer test coupons" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                         </div>
                                                         <div class="project-content">
                                                             <h3 class="project-title">Low-Cost Acoustic Sensing &amp; Data Acquisition for Cryogenic Carbon Fibre Reinforced Polymer</h3>
+                                                            <p class="project-subtitle">The University of Sheffield · MEng Research Project</p>
                                                             <div class="project-description">
                                                                 <p>Compared a £26 piezoelectric disc and Arduino Uno R3 with a laboratory IEPE accelerometer, PCB 482A22 conditioner and PicoScope 4824A on woven carbon fibre reinforced polymer coupons. Twenty-two specimens were made and a motorised liquid-nitrogen dipping rig was built. Both channels detected five out of five controlled mechanical taps. The low-cost channel is a proof of concept for envelope-level event detection, not a substitute for commercial acoustic-emission equipment.</p>
                                                                 <p class="project-description-extra" style="display: none;"><strong>Hardware.</strong> The reference channel was a PCB Piezotronics ICP accelerometer, wax-mounted, powered by a PCB 482A22 conditioner at 4 mA and digitised on a PicoScope 4824A (12-bit, ±5 V, 25 kHz on the ambient test). The prototype channel was a 27 mm piezoelectric disc, Araldite-bonded at the opposite end and read on Arduino Uno R3 pin A3 (10-bit, 0–5 V) at about 500 Hz. A TL072 chain, with AC coupling, a 2.5 V bias, a gain of 101 and a diode clamp, was built on breadboard and then bypassed: the bias rail drifted and the high-impedance input picked up mains. The disc was connected straight to the ADC, so negative half-cycles clip to zero.</p>
@@ -453,12 +560,13 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                         <div class="project-image">
                                                             <img src="optics/fibres.jpg" alt="Orange optical fibre on an alignment stage with a Thorlabs camera and white viewing screen" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                         </div>
                                                         <div class="project-content">
                                                             <h3 class="project-title">Optical Fibre Alignment &amp; Guided-Mode Characterisation</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                             <div class="project-description">
                                                                 <p>Investigated how efficiently a focused laser beam can be launched into an optical fibre and how the output depends on the fibre’s supported modes. Using an aspheric coupling lens on a translation stage and a precision X–Y fibre chuck, I aligned the laser with multimode and single-mode fibre end faces, showing how sensitive coupling is to small mechanical misalignments.</p>
                                                                 <p class="project-description-extra" style="display: none;">The multimode fibre produced a spatially irregular output with bright and dark speckle-like features that changed with launch alignment and fibre bending, consistent with changes in the relative amplitudes and phases of excited guided modes. The single-mode fibre produced a more concentrated, approximately Gaussian profile and required more careful alignment. A Thorlabs camera and Python image displays were used to examine the intensity distributions.</p>
@@ -474,119 +582,13 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                <div class="project-card" data-category="laboratory">
-                                                        <div class="project-image">
-                                                            <img src="optics/spectral-fbg-reflection.jpg" alt="Fibre Bragg grating reflection spectra comparing optical spectrum analyser and tunable-laser measurements around 1550 nm" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
-                                                        </div>
-                                                        <div class="project-content">
-                                                            <h3 class="project-title">Photonic Component Characterisation &amp; Optical Spectral Metrology</h3>
-                                                            <p class="project-subtitle">Imperial College London · 2026</p>
-                                                            <div class="project-description">
-                                                                <p>Characterised semiconductor optical sources and passive fibre-optic components using an optical spectrum analyser, tunable laser and optical power meter. Investigated instrument response, spectral bandwidth, optical insertion loss, coupling ratios and wavelength-dependent reflection through Python-based numerical analysis and experimental measurements around 1550 nm.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Classification.</strong> MSc Optics &amp; Photonics — Laboratory Experiments.</p>
-                                                                <div class="project-description-extra project-highlights" style="display: none;">
-                                                                    <div class="project-highlight"><span class="project-highlight-value">37</span><span class="project-highlight-label">Optical spectra reprocessed</span></div>
-                                                                    <div class="project-highlight"><span class="project-highlight-value">41.7 nm</span><span class="project-highlight-label">SLD spectral bandwidth</span></div>
-                                                                    <div class="project-highlight"><span class="project-highlight-value">43:57</span><span class="project-highlight-label">Measured coupler split</span></div>
-                                                                    <div class="project-highlight"><span class="project-highlight-value">0.441 nm</span><span class="project-highlight-label">FBG reflection bandwidth</span></div>
-                                                                </div>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Optical instrumentation and data acquisition.</strong> Conducted optical measurements using an HP 86140A optical spectrum analyser, Santec TSL-210 tunable laser, Thorlabs superluminescent diode, HP 8153A optical power meter, 2 × 2 fibre coupler and fibre Bragg grating. Acquired optical spectra and power measurements across different resolution bandwidths and laser wavelengths from 1515 to 1595 nm. Instrument control used Python with PyVISA over a GPIB connection to the analyser.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Instrument-response modelling.</strong> Developed a convolution model representing the optical spectrum analyser response as a rectangular slit convolved with a Gaussian optical image. The analysis identified an effective slit width of 0.937 times the configured resolution bandwidth and a Gaussian image FWHM of 0.120 ± 0.008 nm. Reprocessed 37 exported optical traces using Python, reproducing the instrument’s integrated-power readings within 0.4 dB for 36 of the 37 traces.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Semiconductor optical source characterisation.</strong> Compared the spectral characteristics of a narrowband tunable laser and broadband superluminescent diode. The SLD exhibited a measured spectral bandwidth of 41.7 ± 0.3 nm. Its spectral peak increased by 9.9 ± 0.1 dB per decade of analyser bandwidth, closely matching the theoretical prediction of 10 dB per decade. Investigated automatic power control, automatic current control, coherence and instrument-limited spectral resolution.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Passive photonic component testing.</strong> Characterised a nominal 50:50 fibre coupler and obtained a measured splitting ratio of approximately 43:57. Measured insertion losses of approximately 4.66 dB and 3.44 dB at the two output ports, with mean excess loss of 0.99 dB, including connector contributions. Measured the wavelength-selective reflection spectrum of a fibre Bragg grating using both broadband-source spectroscopy and tunable-laser wavelength scanning. The OSA-measured reflection bandwidth was 0.441 ± 0.008 nm. Compared both measurement methods using numerical convolution and wavelength-scale alignment.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Calibration, troubleshooting and data integrity.</strong> Identified a wavelength-scale discrepancy of approximately 1.4–1.5 nm between the laser and optical spectrum analyser. Investigated a substantial absolute-power discrepancy between the OSA and laser display, together with connector repeatability, wavelength sampling, measurement inconsistencies and optical interference. Used uncertainty analysis, regression, independent measurement comparisons and sensitivity tests to distinguish supported component characteristics from unresolved instrument errors. Absolute grating reflectivity could not be reliably established because of the unresolved calibration and reference-measurement limitations.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Engineering relevance.</strong> The project demonstrates hands-on experience directly relevant to photonic component testing, optical instrumentation, passive optical devices, fibre-optic assemblies, wavelength-division multiplexing and photonic packaging test workflows.</p>
-                                                                <div class="project-description-extra" style="display: none;">
-                                                                    <p><strong>Figures.</strong> Experimental bench layout and measured spectral results.</p>
-                                                                    <div class="project-gallery">
-                                                                        <figure class="project-figure">
-                                                                            <img src="optics/spectral-lab-setup.jpg" alt="Optical bench with optical spectrum analyser, tunable laser, SLD, fibre coupler and power meter for spectral characterisation">
-                                                                            <figcaption>Experimental optical bench and measurement configurations for source, coupler and grating characterisation.</figcaption>
-                                                                        </figure>
-                                                                        <figure class="project-figure">
-                                                                            <img src="optics/spectral-osa-response.jpg" alt="Optical spectrum analyser instrument-response modelling with slit and Gaussian convolution fit">
-                                                                            <figcaption>Instrument-response modelling of the optical spectrum analyser slit and image width.</figcaption>
-                                                                        </figure>
-                                                                        <figure class="project-figure">
-                                                                            <img src="optics/spectral-laser-sld.jpg" alt="Spectral comparison of tunable laser and superluminescent diode sources">
-                                                                            <figcaption>Laser and SLD spectral comparison across analyser resolution bandwidths.</figcaption>
-                                                                        </figure>
-                                                                        <figure class="project-figure">
-                                                                            <img src="optics/spectral-fibre-coupler.jpg" alt="Fibre coupler transmission, split ratio and insertion-loss measurements versus wavelength">
-                                                                            <figcaption>Fibre coupler characterisation, including measured split ratio and excess loss with connectors.</figcaption>
-                                                                        </figure>
-                                                                    </div>
-                                                                </div>
-                                                                <button class="project-more-btn">More</button>
-                                                                <button class="project-less-btn" style="display: none;">Less</button>
-                                                            </div>
-                                                            <div class="project-tags">
-                                                                <span class="project-tag">Python</span>
-                                                                <span class="project-tag">Optical Characterisation</span>
-                                                                <span class="project-tag">Optical Testing</span>
-                                                                <span class="project-tag">Optical Spectrum Analyser</span>
-                                                                <span class="project-tag">Data Analysis</span>
-                                                                <span class="project-tag">Optical Metrology</span>
-                                                                <span class="project-tag">PyVISA</span>
-                                                                <span class="project-tag">GPIB</span>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                <div class="project-card" data-category="laboratory">
-                                                        <div class="project-image">
-                                                            <img src="optics/fibre-link-eye-diagrams.jpg" alt="Simulated eye diagrams for 1 Gb/s at 92 km and 10 Gb/s at 17.5 km optical fibre links" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
-                                                        </div>
-                                                        <div class="project-content">
-                                                            <h3 class="project-title">Optical Fibre Link Modelling &amp; Signal Integrity Analysis</h3>
-                                                            <p class="project-subtitle">Imperial College London · 2026</p>
-                                                            <div class="project-description">
-                                                                <p>Developed a computational optical communications model to investigate attenuation, chromatic dispersion, receiver noise and intersymbol interference in 1 and 10 Gb/s fibre links. The study combined Gaussian pulse propagation, statistical noise modelling, digital signal processing and eye-diagram analysis to identify the dominant limitations on transmission distance.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Classification.</strong> MSc Optics &amp; Photonics — Laboratory Experiments.</p>
-                                                                <div class="project-description-extra project-highlights" style="display: none;">
-                                                                    <div class="project-highlight"><span class="project-highlight-value">92.03 km</span><span class="project-highlight-label">Simulated reach at 1 Gb/s</span></div>
-                                                                    <div class="project-highlight"><span class="project-highlight-value">17.58 km</span><span class="project-highlight-label">Simulated reach at 10 Gb/s</span></div>
-                                                                    <div class="project-highlight"><span class="project-highlight-value">84.80 km</span><span class="project-highlight-label">10 Gb/s without dispersion</span></div>
-                                                                    <div class="project-highlight"><span class="project-highlight-value">&lt; 1 m</span><span class="project-highlight-label">Numerical convergence difference</span></div>
-                                                                </div>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Computational modelling and signal processing.</strong> Modelled energy-conserving Gaussian optical pulses propagating through fibre at 1550 nm, incorporating optical attenuation, chromatic dispersion and source spectral linewidth. Simulated photon shot noise using Poisson statistics and receiver electronic noise using noise-equivalent power. Implemented a second-order Butterworth receiver filter and calibrated the sampling phase from the noiseless signal response.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Signal integrity and transmission performance.</strong> Used eye diagrams, pattern-conditioned decision statistics and a six-sigma Q-factor criterion to estimate maximum transmission distances. The model predicted transmission limits of 92.03 km at 1 Gb/s and 17.58 km at 10 Gb/s. Controlled removal of individual impairments established that attenuation was the dominant limitation at 1 Gb/s, while dispersion-induced intersymbol interference dominated at 10 Gb/s. Removing chromatic dispersion increased the simulated 10 Gb/s transmission distance from 17.58 km to 84.80 km.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Numerical verification and sensitivity analysis.</strong> Performed parameter sensitivity analysis to investigate the effects of fibre attenuation, dispersion, source linewidth, optical power and receiver noise. Independent filter construction and direct convolution reproduced the calculated eye Q-factor to within 10⁻¹⁰ relative error. Increasing the temporal resolution from 128 to 1024 samples per bit changed the predicted transmission limit by less than 1 metre. Applied direct simulated error counting and a Chernoff-bound analysis to evaluate the limitations of Gaussian-tail BER approximations. The predicted transmission distances are computational results obtained under an idealised receiver and Gaussian pulse model, not experimentally measured transmission performance.</p>
-                                                                <p class="project-description-extra" style="display: none;"><strong>Engineering relevance.</strong> The project demonstrates skills applicable to optical link budgets, high-speed optical interconnects, signal integrity, transceiver development and system-level optical communications modelling.</p>
-                                                                <div class="project-description-extra" style="display: none;">
-                                                                    <p><strong>Figures.</strong> Simulated eye diagrams and sensitivity analysis from the numerical model.</p>
-                                                                    <div class="project-gallery">
-                                                                        <figure class="project-figure">
-                                                                            <img src="optics/fibre-link-eye-diagrams.jpg" alt="Simulated eye openings at 1 Gb/s over 92 km and 10 Gb/s over 17.5 km">
-                                                                            <figcaption>Simulated eye diagrams at the modelled transmission limits for 1 Gb/s and 10 Gb/s links.</figcaption>
-                                                                        </figure>
-                                                                        <figure class="project-figure">
-                                                                            <img src="optics/fibre-link-sensitivity.jpg" alt="Local sensitivity of simulated fibre-link reach to loss, dispersion, linewidth, NEP and peak power">
-                                                                            <figcaption>Parameter sensitivity analysis showing loss-limited behaviour at 1 Gb/s and dispersion-limited behaviour at 10 Gb/s.</figcaption>
-                                                                        </figure>
-                                                                    </div>
-                                                                </div>
-                                                                <button class="project-more-btn">More</button>
-                                                                <button class="project-less-btn" style="display: none;">Less</button>
-                                                            </div>
-                                                            <div class="project-tags">
-                                                                <span class="project-tag">Python</span>
-                                                                <span class="project-tag">SciPy</span>
-                                                                <span class="project-tag">Optical Communications</span>
-                                                                <span class="project-tag">Signal Integrity</span>
-                                                                <span class="project-tag">Digital Signal Processing</span>
-                                                                <span class="project-tag">Numerical Modelling</span>
-                                                                <span class="project-tag">Eye Diagram Analysis</span>
-                                                                <span class="project-tag">BER Modelling</span>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                         <div class="project-image">
                                                             <img src="optics/foucault-knife-edge-pupil.jpg" alt="Experimental Foucault knife-edge pupil image showing a bright crescent and shadow boundary from a concave mirror test" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                         </div>
                                                         <div class="project-content">
                                                             <h3 class="project-title">Optical Aberration Characterisation &amp; Foucault Knife-Edge Metrology</h3>
-                                                            <p class="project-subtitle">Imperial College London · 2026</p>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                             <div class="project-description">
                                                                 <p>Investigated optical aberrations in spherical and parabolic mirrors using Foucault knife-edge testing, computational ray tracing and image processing. Combined optical bench measurements with Seidel aberration theory to analyse off-axis astigmatism, longitudinal focal separation and finite-conjugate wavefront errors.</p>
                                                                 <p class="project-description-extra" style="display: none;"><strong>Classification.</strong> MSc Optics &amp; Photonics — Laboratory Experiments.</p>
@@ -641,13 +643,13 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                         <div class="project-image">
                                                             <img src="optics/experimental-fibre-link-bench.jpg" alt="OptoSci optical communications trainer and Rohde and Schwarz oscilloscope used for multimode fibre link characterisation" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                         </div>
                                                         <div class="project-content">
                                                             <h3 class="project-title">Experimental Optical Fibre Link &amp; Bandwidth Characterisation</h3>
-                                                            <p class="project-subtitle">Imperial College London · 2026</p>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                             <div class="project-description">
                                                                 <p>Experimentally characterised multimode optical fibre communication links using optical transmitters, photoreceivers and a digital oscilloscope. Investigated the relationships between transmission distance, modulation frequency, rise time, timing jitter and signal quality at data rates of up to 40 Mbit/s.</p>
                                                                 <p class="project-description-extra" style="display: none;"><strong>Classification.</strong> MSc Optics &amp; Photonics — Laboratory Experiments.</p>
@@ -689,7 +691,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                <div class="project-card" data-category="competition">
+<div class="project-card" data-category="competition">
                                                         <div class="project-image">
                                                             <img src="photonarena.png" alt="PhotonArena — AI-assisted photonic component design with simulated light fields" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                             <div class="project-overlay">
@@ -700,6 +702,7 @@
                                                         </div>
                                                         <div class="project-content">
                                                             <h3 class="project-title">PhotonArena — AI-Assisted Photonic Component Design</h3>
+                                                            <p class="project-subtitle">Imperial AI Hackathon</p>
                                                             <div class="project-description">
                                                                 <p>Developed PhotonArena as part of a multidisciplinary team at the Imperial AI Hackathon 2026 (Imperial College London, November 2026), exploring AI agents and physics-based simulations to automate the design and evaluation of integrated photonic components. The project focuses on 1 × 2 multimode-interference (MMI) splitters operating at 1550 nm: AI agents propose candidate device geometries, which a two-dimensional numerical solver evaluates against optical transmission and geometric constraints.</p>
                                                                 <p class="project-description-extra" style="display: none;"><strong>Technical implementation.</strong> Built a benchmark framework comprising 12 photonic design briefs, parameterised splitter geometries, a physics-based evaluation engine, baseline comparisons and a solver-labelled dataset containing 2,000 records across 1,783 distinct geometries. The workflow integrates automated design exploration, simulation-based feedback and quantitative benchmarking.</p>
@@ -720,7 +723,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                <div class="project-card" data-category="competition">
+<div class="project-card" data-category="competition">
                                                         <div class="project-image">
                                                             <img src="QHack Bristol.png" alt="Quantum Heist" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                             <div class="project-overlay">
@@ -731,6 +734,7 @@
                                                         </div>
                                                         <div class="project-content">
                                                             <h3 class="project-title">Quantum Heist</h3>
+                                                            <p class="project-subtitle">Quantum Computing Hackathon</p>
                                                             <div class="project-description">
                                                                 <p>A creative and engaging quantum hackathon project that transforms the weighted Max-Cut problem into a realistic bank robbery scenario. The bank's vault network is modeled as a 5-node graph where nodes represent vaults and edges represent guarded pathways or critical alarm triggers.</p>
                                                                 <p class="project-description-extra" style="display: none;">By assigning an extremely high weight of 10,000 to the alarm edge between nodes 3 and 4, we ensure QAOA always includes this edge in the cut, forcing the decoy team to pass through and silently disable the main alarm system. High weights on other edges (such as 1-2) mark the locations of elite security guards that must be neutralized first, allowing the main robbery crew to reach the vaults undetected.</p>
@@ -746,12 +750,13 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/twyman-green.jpg" alt="Twyman-Green interferometer with green filter housing, camera and precision mirror mounts on an optical table" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Twyman–Green Interferometry &amp; Aberration Analysis</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Used a Twyman–Green interferometer to reveal wavefront aberrations through interference between a test beam and a reference beam. Relative mirror tilt, optical-path matching and defocus were adjusted while a Thorlabs camera captured the resulting interference patterns, with fringe curvature, spacing and orientation used to interpret departures from a plane wavefront.</p>
                                                             <p class="project-description-extra" style="display: none;">In parallel, I modelled the wavefront using a fourth-order spherical-aberration term, a quadratic defocus term and linear tilt. For an illustrative spherical aberration of 4 wavelengths, numerical optimisation showed that a negative defocus of −4 wavelengths reduced the calculated peak-to-valley variation from 4 to 1 wavelength—a 75% reduction in the modelled wavefront variation, not a measured improvement to the physical lens.</p>
@@ -766,12 +771,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/filters.jpg" alt="Optical breadboard setup used for spectroscopy and optical filter characterisation" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Optical Spectroscopy &amp; Filter Characterisation</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Investigated how the spectrum of a light source and the transmission properties of optical filters affect an optical measurement. Using a fibre-coupled Ocean Optics HR4000 spectrometer, I acquired spectra from a cadmium discharge lamp and a broadband white-light source, and examined coloured and interference-based optical filters.</p>
                                                             <p class="project-description-extra" style="display: none;">Python analysis identified cadmium emission features near 467.77, 479.96, 508.68 and 643.67 nm. Relative to listed reference lines, the largest absolute peak-position difference was approximately 0.13 nm. Coloured filters showed distinct transmission characteristics, including red cut-on behaviour and a green-centred response. The work also examined why interference filters can exhibit narrow passbands and why their central wavelength shifts with incidence angle.</p>
@@ -787,12 +793,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/feco.jpg" alt="Imperial College applied optics FECO bench with green housing on an optical table under blue laboratory cabinets" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Thin-Film Step-Height Analysis Using FECO</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Used fringes of equal chromatic order (FECO) to investigate a small surface step through wavelength-dependent interference. The sample consisted of two partially reflecting aluminium-coated surfaces separated by a transparent adhesive layer, with a thin-film step changing the optical separation over part of the field.</p>
                                                             <p class="project-description-extra" style="display: none;">Three recorded wavelength triplets from different regions of the visible spectrum were analysed using the supplied adhesive refractive index of 1.56. Calculated nominal step heights were 72.95, 71.79 and 73.29 nm, giving an arithmetic mean of 72.68 nm and a between-region sample standard deviation of 0.78 nm. Derivative-based uncertainty propagation showed how small wavelength-reading errors can substantially influence a nanometre-scale result.</p>
@@ -808,12 +815,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/speckle.jpg" alt="Optical rail setup used for laser speckle statistics and image correlation measurements" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Laser Speckle Statistics &amp; Image Correlation</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Examined the granular bright and dark patterns produced when coherent laser light is scattered by a diffuser. Using a 632.8 nm helium–neon laser, an adjustable aperture and a Thorlabs CCD camera, I studied how the illuminated aperture affects speckle size and how recorded intensity varies across an image, and simulated a random-phase scattering surface in Python using a two-dimensional Fourier transform.</p>
                                                             <p class="project-description-extra" style="display: none;">Analysis compared measured camera histograms with the exponential intensity distribution predicted for fully developed speckle. The recorded image had a mean intensity of 272.36 digital counts and standard deviation of 227.27, giving a speckle contrast of 0.834 against an ideal value of 1. Spatial autocorrelation yielded approximate widths of 26.08 µm horizontally and 29.12 µm vertically.</p>
@@ -830,12 +838,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/interferometer-modelling.jpg" alt="Synthetic interferogram showing fringe patterns from spherical aberration combined with reference-beam tilt" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Interferometer Modelling with Zernike Aberrations</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Python-based computational optics project exploring how wavefront phase errors appear as measurable interferometer intensity patterns. Starting with two coherent optical fields, I represented a circular test pupil and a reference wavefront, then calculated the observed intensity from the squared magnitude of their combined electric fields.</p>
                                                             <p class="project-description-extra" style="display: none;">I implemented and examined eleven Zernike aberration modes from the laboratory exercise, including piston, tip/tilt, defocus, astigmatism, coma, trefoil and primary spherical aberration. Two-dimensional grids were used to display each mode, check approximate RMS normalisation and compare pairwise inner products to test expected orthogonality over a circular pupil.</p>
@@ -853,12 +862,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/polarisation.jpg" alt="Long optical rail polarisation experiment with blue source housing and precision translation stages" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Optical Polarisation &amp; Waveplate Characterisation</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Examined how light polarisation can be generated, altered and measured using optical components. A measurement path comprising an LED, a linear polariser, an analyser, a silicon photodiode and interchangeable half-wave and quarter-wave plates was assembled and investigated against Malus’ law.</p>
                                                             <p class="project-description-extra" style="display: none;">Thirteen measurements across 0–360° showed a strong periodic cosine-squared response, with measured maxima near 1.94 V and minima close to zero. SciPy fitting and orthogonal-distance regression produced a fitted maximum of approximately 1.9320 ± 0.0075 V and an angular offset of −0.916 ± 0.264°.</p>
@@ -874,12 +884,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/diffraction.jpg" alt="Laser diffraction setup on an optical rail with adjustable aperture, viewing screen and digital calipers" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Near- and Far-Field Diffraction</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Combined numerical diffraction theory with optical-bench measurements to investigate how light spreads after passing through a narrow slit. Fresnel and Fraunhofer regimes were compared in Python using Fresnel integrals and Cornu-spiral representations, alongside measurements with a nominal 520 nm laser and an adjustable slit.</p>
                                                             <p class="project-description-extra" style="display: none;">As the slit setting increased, the measured separation between the first diffraction minima decreased from approximately 3.69 mm to 0.62 mm, consistent with the inverse dependence of diffraction spread on aperture width. A linear fit produced a wavelength estimate of roughly 522 nm, close to the nominal source wavelength. Pattern evolution was also recorded at objective-to-screen distances spanning about 17.5 to 62.5 cm.</p>
@@ -896,12 +907,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/astigmatism.jpg" alt="Vintage Troughton and Simms nodal-slide optical bench used for astigmatism and field-curvature measurements" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Astigmatism &amp; Field-Curvature Measurements</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Investigated why a lens can focus an off-axis point differently in perpendicular directions. A nodal-slide test apparatus was used to rotate a nominal 100 mm focal-length lens relative to a fixed optical bench, measuring the axial positions of the tangential focal line, sagittal or radial focal line and circle of least confusion.</p>
                                                             <p class="project-description-extra" style="display: none;">Measurements covered field angles from −25° to +25° in 5° steps. At zero field angle, both line foci coincided at the recorded 34.00 mm datum. At +25°, the tangential position was 30.15 mm and the radial position 34.24 mm, corresponding to an axial separation of approximately 4.09 mm.</p>
@@ -916,12 +928,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/microscope-illumination.jpg" alt="Black laboratory microscope on an optical breadboard used to compare critical and Köhler illumination" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Critical vs Köhler Microscope Illumination</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Compared two methods of delivering light to a specimen: critical illumination and Köhler illumination. Using a Beck microscope, an LED illuminator, a substage condenser and a razor blade as a high-contrast test object, I adjusted the source, mirror and condenser to investigate how the apparent image depends on where the illumination source is optically imaged.</p>
                                                             <p class="project-description-extra" style="display: none;">In critical illumination, the condenser forms an image of the LED source near the specimen plane, and the recorded razor-edge field showed uneven illumination and visible structure behind the dark edge. The Köhler arrangement separates the images of the source and field diaphragm, allowing the illuminated area to be controlled with the field iris while the condenser iris changes the angular range of incident light.</p>
@@ -936,12 +949,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/holography.jpg" alt="Optical breadboard holography setup with laser, spatial filter and lab sheet labelled Holography" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Two-Beam Holography &amp; Laser Spatial Filtering</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Examined two techniques used in coherent optical imaging: interference between two laser beams and spatial filtering of an expanded beam. A beamsplitter and steering mirrors divided a laser into two paths that were recombined near a microscope objective, forming a visible interference pattern sensitive to relative beam direction and mechanical disturbances.</p>
                                                             <p class="project-description-extra" style="display: none;">A striped calibration mask was introduced to relate the magnified projected pattern to physical spacing, while inserting transparent tape into one path demonstrated how local phase variations can distort the interference pattern. The recorded work was primarily qualitative; a final calibrated fringe-spacing comparison was not established.</p>
@@ -957,12 +971,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/fourier-optics.jpg" alt="Optical rail labelled Fourier Optics with lenses, fibre-coupled source and viewing screen" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Fourier Optics — Diffraction, Wave Propagation &amp; Optical Image Formation</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Computational optics project investigating how Fourier-transform techniques describe the propagation, diffraction and focusing of light. Using Python, NumPy, SciPy and Matplotlib, I explored the relationship between the spatial distribution of an optical field and its diffraction pattern, combining Fresnel and Fraunhofer models, pupil functions and point-spread functions.</p>
                                                             <p class="project-description-extra" style="display: none;">Two-dimensional FFTs and SciPy’s ZoomFFT were used to simulate the image formed by a circular-aperture lens, reproducing the Airy pattern. For a model lens with a 300 mm focal length, 30 mm aperture diameter and 500 nm illumination wavelength, the calculated first three dark-ring radii were approximately 6.10, 11.17 and 16.19 µm. Numerical aperture, defocus, spherical aberration, coma and astigmatism were examined for their effects on the PSF and Strehl ratio.</p>
@@ -981,12 +996,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="laboratory">
+<div class="project-card" data-category="laboratory">
                                                     <div class="project-image">
                                                         <img src="optics/star-test.jpg" alt="Computed Airy point-spread function showing a bright central disc surrounded by diffraction rings" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Star Test &amp; Point-Spread-Function Modelling</h3>
+                                                            <p class="project-subtitle">Imperial College London</p>
                                                         <div class="project-description">
                                                             <p>Computational imaging project investigating how a lens forms the image of a point source and how that image changes when the optical system is defocused or aberrated. Fourier-transform methods were used to calculate the point-spread function of a circular pupil, reproducing the expected Airy pattern.</p>
                                                             <p class="project-description-extra" style="display: none;">For an illustrative 300 mm focal-length system with a pupil radius of 15 mm and 0.5 µm illumination wavelength, the calculated radii of the first three dark rings were 6.10, 11.17 and 16.19 µm. Enlarging the pupil narrowed the central spot, showing the relationship between numerical aperture and lateral resolution. The model also predicted an approximately 400 µm separation between successive on-axis intensity zeros as defocus was varied.</p>
@@ -1003,12 +1019,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="engineering">
+<div class="project-card" data-category="engineering">
                                                     <div class="project-image">
                                                         <img src="Bytronic.png" alt="Bytronic industrial training rig" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">PLC-Controlled Industrial Sorting, Monitoring and Temperature Regulation</h3>
+                                                            <p class="project-subtitle">The University of Sheffield</p>
                                                         <div class="project-description">
                                                             <p>Programmed a Bytronic training system in Siemens TIA Portal, using PLC ladder logic and a WinCC HMI, to sort metal pegs and plastic rings, count components and finished assemblies, stop the conveyor when the line was idle, raise production and rejection alerts, and regulate an oven with a manually tuned PID controller.</p>
                                                             <p class="project-description-extra" style="display: none;"><strong>Problem and objective.</strong> The rig sorts metal pegs and plastic rings, moves them on a belt and feeds an oven. The task was to extend the PLC program so the line could count parts, stop an empty conveyor, tell the operator when production or rejection targets were reached, and hold oven temperature with a commissioned PID loop.</p>
@@ -1033,12 +1050,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="engineering">
+<div class="project-card" data-category="engineering">
                                                     <div class="project-image">
                                                         <img src="CFD VProfile.jpg" alt="CFD Analysis" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">CFD Analysis of Turbulent Flow over a Backward-Facing Step</h3>
+                                                            <p class="project-subtitle">The University of Sheffield</p>
                                                         <div class="project-description">
                                                             <p>A high-fidelity 2D CFD investigation of incompressible turbulent flow over a classic backward-facing step benchmark (Driver & Seegmiller, 1985) was performed using ANSYS Fluent. The computational domain was carefully designed with an optimized inlet length of 0.76 m to develop a fully turbulent boundary layer matching the experimental thickness of 19 mm at 4 step heights upstream of the expansion.</p>
                                                             <p class="project-description-extra" style="display: none;">A structured mesh with 20 inflation layers (first cell height ensuring y⁺ < 1 everywhere), growth rate 1.36, and localized face sizing delivered excellent near-wall resolution and mesh quality (average aspect ratio 1.11).</p>
@@ -1056,7 +1074,7 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="engineering">
+<div class="project-card" data-category="engineering">
                                                     <div class="project-image">
                                                         <img src="epuck.png" alt="E-Puck2 Robot" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                         <div class="project-overlay">
@@ -1067,6 +1085,7 @@
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Exploration of a Finite Area & Object Tracking Using a 2 DOF E-Puck2 Robot</h3>
+                                                            <p class="project-subtitle">The University of Sheffield</p>
                                                         <div class="project-description">
                                                             <p>An embedded robotics project using the E-Puck2 miniature robot to solve two distinct real-time control challenges. Task 1 required full exploration of an unknown obstacle-filled arena without collisions or trapping.</p>
                                                             <p class="project-description-extra" style="display: none;">A lightweight reactive strategy using only the front ToF sensor and four infrared proximity sensors, combined with simple threshold-based rules and randomised escape turns, achieved a perfect 100% assessment score with smooth, efficient coverage. Task 2 demanded detection, approach, and continuous non-contact tracking of a moving 10 cm cylindrical object. A clean three-state finite state machine (Search → Approach → Chase) was implemented: 360° proximity sensors locate the object and estimate angle, proportional control smoothly aligns the robot, and the front ToF sensor maintains a safe 20–50 mm distance band while following straight and curved trajectories. The system scored 75% officially (full marks for detection, approach, chasing, and speed control) with minor deductions only for rare close-start collisions, demonstrating robust real-world performance on resource-constrained hardware.</p>
@@ -1081,12 +1100,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="engineering">
+<div class="project-card" data-category="engineering">
                                                     <div class="project-image">
                                                         <img src="Clevis.png" alt="Clevis Assembly" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">Finite Element Analysis of Clevis Assembly Under Tensile Load</h3>
+                                                            <p class="project-subtitle">The University of Sheffield</p>
                                                         <div class="project-description">
                                                             <p>Constructed a computationally efficient quarter-symmetry 3D FEA model of a clevis assembly, simplifying geometry while preserving stress-critical features; reduced simulation time by 75% using Hex-dominant quadratic meshing and achieved <1% stress convergence at 2 mm element size. Performed rigorous verification and validation, including reaction force equilibrium checks and Digital Image Correlation (DIC) comparison; validated normal and shear strain fields with <1.5% error in X-direction strain and <0.2 μm residual displacement at fixed end.</p>
                                                             <p class="project-description-extra" style="display: none;">Evaluated stress distribution and failure risk using Von Mises criteria, identifying local peak stress of 217.94 MPa with a factor of safety ≈ 1.2; conducted sensitivity study comparing quarter vs full assembly, confirming <10% deviation and model robustness under 12.5 kN loading.</p>
@@ -1101,12 +1121,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="engineering">
+<div class="project-card" data-category="engineering">
                                                     <div class="project-image">
                                                         <img src="Vib.png" alt="Vibrational Analysis" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">A Comparative Vibrational Analysis on Three Different Steam Turbine Blades</h3>
+                                                            <p class="project-subtitle">The University of Sheffield</p>
                                                         <div class="project-description">
                                                             <p>Modal analysis was performed on three steam turbine blades using tap tests at ten points arranged in a 5×2 grid. Frequency response functions were computed from five averaged impacts per point.</p>
                                                             <p class="project-description-extra" style="display: none;">The first five natural frequencies were extracted as follows: Blade 1 (120.25–644.5 Hz), Blade 2 (116.75–645.75 Hz), and Blade 3 (112.00–650.75 Hz), confirming Blade 1 was stiffest and Blade 3 most flexible. Blade 2 was intermediate, with a first-mode frequency ~7% below Blade 1. Modes were consistent in shape, but Blade 2 and 3 showed slightly lower frequency integrity.</p>
@@ -1123,12 +1144,13 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="engineering">
+<div class="project-card" data-category="engineering">
                                                     <div class="project-image">
                                                         <img src="EAPC.png" alt="250 W Electric Pedal-Assist Gearbox" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                     </div>
                                                     <div class="project-content">
                                                         <h3 class="project-title">250 W Electric Pedal-Assist Gearbox</h3>
+                                                            <p class="project-subtitle">The University of Sheffield</p>
                                                         <div class="project-description">
                                                             <p>A fully enclosed, laser-cut acrylic gearbox that turns a 270 Kv outrunner brushless motor into a road-legal 250 W pedal-assist system for a tandem bike. 17:1 reduction via a three-stage compound gear train (all acrylic gears, 3–4 sheets laminated, thicknesses calculated from Lewis form factor and Shigley Eq. 14-8). Final stage drives a 16 T chain sprocket. Everything runs on 608 bearings and M8 shafts, side plates 3 mm acrylic, total envelope roughly 200 × 120 × 80 mm.</p>
                                                             <p class="project-description-extra" style="display: none;">We hit minimum FoS 2.84 on the large idler gears and 3.06 on the pinions under 50 N tooth load (worst-case single-tooth contact). Sprocket spline interface cleared FoS 8+ with 20 N per face. Motor mount and main side plates survived simulated 800 N chain tension and 100 N vibration loading from the motor with plenty of margin. Arduino Nano handles cadence sensing, 20 A current limit, and cuts power dead above 24.9 km/h to stay UK EAPC-legal.</p>
@@ -1146,7 +1168,7 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                <div class="project-card" data-category="independent">
+<div class="project-card" data-category="independent">
                                                     <div class="project-image">
                                                         <img src="Port.png" alt="Portfolio Website" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
                                                         <div class="project-overlay">
