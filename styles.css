@@ -2340,11 +2340,12 @@ button.cookie-settings-btn {
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
     .awards-grid {
         grid-template-columns: 1fr;
     }
 
+    /* Mobile/tablet: show 3 awards until Show More */
     .award-compact-hidden:not(.award-revealed) {
         display: none !important;
     }
